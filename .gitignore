@@ -1,0 +1,13 @@
+# local environment
+.venv/
+__pycache__/
+*.pyc
+
+# parsed data with personal contact info (regenerate locally; site itself is in docs/)
+parsed.json
+
+# editor + os cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp

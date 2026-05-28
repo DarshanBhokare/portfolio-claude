@@ -1,0 +1,115 @@
+{
+  "contact": {
+    "name": "Darshan Dhatrak",
+    "title": "Software Engineer · Builder of useful things",
+    "email": "dhatrak.r@northeastern.edu",
+    "phone": "+1 (857) 555-0102",
+    "linkedin": "https://linkedin.com/in/darshan-dhatrak",
+    "github": "https://github.com/darshan",
+    "website": "https://darshan.dev",
+    "location": "Boston, MA",
+    "links": []
+  },
+  "summary": "Graduate student and engineer focused on developer tools, distributed systems, and shipping pragmatic software. I like turning messy problems into small, reliable systems.",
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "company": "Acme Corp",
+      "start": "May 2025",
+      "end": "Aug 2025",
+      "bullets": [
+        "Built a service that batched 20M+ daily events into Snowflake, cutting ingestion cost by 38%.",
+        "Owned the migration from legacy cron jobs to Airflow DAGs, reducing on-call pages by 60%.",
+        "Designed a typed event schema in Protobuf used by 4 downstream teams."
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "company": "Northeastern University · Khoury College",
+      "start": "Sep 2024",
+      "end": "Present",
+      "bullets": [
+        "Investigating retrieval strategies for code-aware LLM assistants.",
+        "Co-authored a paper accepted at a workshop on practical ML systems."
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "company": "Initech",
+      "start": "Jul 2022",
+      "end": "Jul 2024",
+      "bullets": [
+        "Led a 3-person team rewriting the payments service from Node to Go.",
+        "Wrote the migration plan for moving 12 services off a self-hosted Postgres cluster to RDS.",
+        "Reduced p99 checkout latency from 880ms to 210ms."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "promptlog",
+      "tech": "TypeScript · SQLite · Hono",
+      "description": "A local-first viewer for LLM prompt + completion history with full-text search and tagging.",
+      "bullets": [],
+      "links": ["https://github.com/darshan/promptlog"]
+    },
+    {
+      "name": "tinydiff",
+      "tech": "Rust · WASM",
+      "description": "A 4KB diff renderer for the browser. Used by a handful of dev tools to show code changes.",
+      "bullets": [],
+      "links": ["https://github.com/darshan/tinydiff"]
+    },
+    {
+      "name": "shelfd",
+      "tech": "Python · FastAPI · Postgres",
+      "description": "A self-hosted reading tracker that pulls highlights from Kindle and surfaces them weekly by topic.",
+      "bullets": [],
+      "links": ["https://shelfd.app"]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": ["Python", "TypeScript", "Go", "Rust", "SQL", "Bash"]
+    },
+    {
+      "label": "Systems",
+      "items": ["Postgres", "Redis", "Kafka", "Snowflake", "Airflow", "Docker", "Kubernetes"]
+    },
+    {
+      "label": "Web",
+      "items": ["React", "Next.js", "Tailwind", "FastAPI", "tRPC"]
+    },
+    {
+      "label": "Cloud",
+      "items": ["AWS (ECS, RDS, S3, Lambda)", "GCP (BigQuery, Cloud Run)", "Cloudflare"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Northeastern University",
+      "degree": "M.S. in Computer Science",
+      "start": "Sep 2024",
+      "end": "May 2026",
+      "details": ["GPA 3.9 / 4.0", "Coursework: Distributed Systems, Compilers, ML Systems"]
+    },
+    {
+      "institution": "University of Pune",
+      "degree": "B.E. in Computer Engineering",
+      "start": "2018",
+      "end": "2022",
+      "details": ["Graduated with distinction"]
+    }
+  ],
+  "other": [
+    {
+      "heading": "Certifications",
+      "items": ["AWS Certified Solutions Architect — Associate", "Google Cloud Professional Data Engineer"]
+    },
+    {
+      "heading": "Languages",
+      "items": ["English (fluent)", "Hindi (native)", "Marathi (native)"]
+    }
+  ]
+}

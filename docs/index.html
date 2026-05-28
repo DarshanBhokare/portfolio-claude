@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Darshan Mahendra Bhokare — Software Development Engineer</title>
+<meta name="description" content="SDE building distributed systems, robotics infrastructure, and AWS-backed services. Currently at Amazon working on integration testing, release automation, and LLM-driven motion planning for robotics programs." />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: "#0b0d10",
+          panel: "#12151a",
+          edge: "#1f242c",
+          fg: "#e6e8eb",
+          mute: "#8a93a0",
+          accent: "#7dd3fc",
+        },
+        fontFamily: {
+          sans: ['"Inter"', "ui-sans-serif", "system-ui", "sans-serif"],
+          mono: ['"JetBrains Mono"', "ui-monospace", "monospace"],
+        },
+      },
+    },
+  };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+  rel="stylesheet"
+/>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: radial-gradient(ellipse at top, #14181f 0%, #0b0d10 60%); }
+  .chip { @apply inline-flex items-center rounded-full border border-edge bg-panel px-3 py-1 text-xs font-medium text-fg/90; }
+  .card { @apply rounded-2xl border border-edge bg-panel/70 backdrop-blur-sm p-6 transition hover:border-accent/50 hover:bg-panel; }
+  .section-title { @apply text-xs font-semibold uppercase tracking-[0.18em] text-accent; }
+  .section-h { @apply mt-2 text-3xl sm:text-4xl font-bold text-fg; }
+  .timeline-dot { @apply absolute -left-[7px] top-2 h-3 w-3 rounded-full bg-accent ring-4 ring-ink; }
+</style>
+</head>
+<body class="font-sans text-fg antialiased selection:bg-accent/30">
+
+<!-- Top nav -->
+<header class="sticky top-0 z-30 border-b border-edge/60 bg-ink/70 backdrop-blur">
+  <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+    <a href="#top" class="font-mono text-sm font-medium text-fg">
+      Darshan<span class="text-accent">.</span>
+    </a>
+    <div class="hidden gap-6 text-sm text-mute sm:flex">
+<a href="#experience" class="hover:text-fg">Experience</a><a href="#projects" class="hover:text-fg">Projects</a><a href="#skills" class="hover:text-fg">Skills</a><a href="#education" class="hover:text-fg">Education</a>      <a href="#contact" class="hover:text-fg">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top" class="mx-auto max-w-5xl px-6">
+
+  <!-- HERO -->
+  <section class="pt-20 pb-16 sm:pt-28 sm:pb-24">
+    <p class="font-mono text-sm text-accent">hi, my name is</p>
+    <h1 class="mt-3 text-4xl font-bold tracking-tight sm:text-6xl">
+      Darshan Mahendra Bhokare<span class="text-accent">.</span>
+    </h1>
+    <p class="mt-3 text-xl text-mute sm:text-2xl">Software Development Engineer</p>
+    <p class="mt-6 max-w-2xl text-base leading-relaxed text-fg/80">SDE building distributed systems, robotics infrastructure, and AWS-backed services. Currently at Amazon working on integration testing, release automation, and LLM-driven motion planning for robotics programs.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="mailto:darshanbhokare14@gmail.com"
+         class="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-ink hover:bg-accent/90">
+        Get in touch
+      </a>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-16">
+    <p class="section-title">01 / where I've worked</p>
+    <h2 class="section-h">Experience</h2>
+    <ol class="mt-10 relative border-l border-edge pl-8 space-y-10">
+      <li class="relative">
+        <span class="timeline-dot"></span>
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 class="text-lg font-semibold text-fg">
+            Software Development Engineer <span class="text-mute font-normal">@ Amazon, Boston, MA</span>          </h3>
+          <span class="font-mono text-xs text-mute">
+            January 2025 — Present          </span>
+        </div>
+        <ul class="mt-3 space-y-2 text-sm text-fg/80">
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Slashed feature testing time by up to 2 days per feature by developing an integration test setup leveraging simulation, mimicking production robotic work cell workflows and enabling 15 developers across 3 teams to test features virtually.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Reduced minimum recovery time from 2 minutes to 5 seconds (24x faster) by implementing service health monitoring to detect failures and auto-recover, eliminating manual intervention and restoring halted workflows.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Architected release infrastructure to support scaling from beta to production, building end-to-end automation with AWS CDK (IaC) and CI/CD pipelines to push Docker images to ECR and deploy software across sites.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Unblocked analytics adoption for KPI tracking and optimization by implementing summary generation that aggregates workflow execution data and failure reasons, publishing results to AWS S3.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Contributed to a reusable software stack enabling LLM-driven motion planning for 4+ robotics programs, implementing components with design patterns and Kotlin coroutines.</span></li>
+        </ul>
+      </li>
+      <li class="relative">
+        <span class="timeline-dot"></span>
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 class="text-lg font-semibold text-fg">
+            Software Development Engineer Co-op <span class="text-mute font-normal">@ Amazon, Boston, MA</span>          </h3>
+          <span class="font-mono text-xs text-mute">
+            January 2024 — August 2024          </span>
+        </div>
+        <ul class="mt-3 space-y-2 text-sm text-fg/80">
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Enabled estimated $5M in annual labor cost savings by implementing an AWS Lambda function using Java, TypeScript, and DynamoDB to detect idle stations in FCs and automate Slack alerts for timely station logouts.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Reduced ticket resolution time by 60%, saving hundreds of man-hours, by developing a highly available AWS Athena-based service that executes optimized SQL queries on data lake tables to identify root causes of pod gaps.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Lowered AWS Lambda invocations by a factor of 1000 through restructuring event-driven workflows, eliminating redundant triggers and reducing operational costs.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Decreased API latency and resolved timeout issues by optimizing RESTful APIs in API Gateway and enforcing indexed queries on DynamoDB tables, enhancing reliability and customer trust.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Maintained high code quality standards by following SOLID principles and delivering clean, thoroughly tested, and bug-free code across microservices; ensured high uptime and operational efficiency in a high-traffic production environment.</span></li>
+        </ul>
+      </li>
+      <li class="relative">
+        <span class="timeline-dot"></span>
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 class="text-lg font-semibold text-fg">
+            Software Development Intern <span class="text-mute font-normal">@ Sidhman Technologies, Nashik, India</span>          </h3>
+          <span class="font-mono text-xs text-mute">
+            March 2022 — August 2022          </span>
+        </div>
+        <ul class="mt-3 space-y-2 text-sm text-fg/80">
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Built a scalable ticketing application with microservices architecture using Node.js and Express.js, deployed on GCP, and included a payment service with Stripe API and a 15-minute checkout limit, while conducting testing using Jest.</span></li>
+          <li class="flex gap-3"><span class="text-accent">▸</span><span>Created an event bus with Kafka, resolving asynchronous communication challenges and enabling seamless, reliable event processing between Tickets and Orders services, boosting system stability while decreasing latency.</span></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16">
+    <p class="section-title">02 / things I've built</p>
+    <h2 class="section-h">Projects</h2>
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="card flex flex-col">
+        <div class="flex items-start justify-between gap-3">
+          <h3 class="text-lg font-semibold text-fg">ShopHub</h3>
+        </div>
+<p class="mt-3 text-sm leading-relaxed text-fg/80">Serverless e-commerce application with event-driven communication built on AWS Serverless services, designed for seamless integration and high scalability.</p>        <ul class="mt-3 space-y-1 text-sm text-fg/75">
+<li>• Processed asynchronous events through EventBridge and SQS, and managed synchronous events via API Gateway, driving RESTful API-driven development.</li>        </ul>
+        <p class="mt-auto pt-4 font-mono text-xs text-mute">TypeScript · Node.js · AWS Lambda · DynamoDB · CloudWatch · S3</p>
+      </article>
+      <article class="card flex flex-col">
+        <div class="flex items-start justify-between gap-3">
+          <h3 class="text-lg font-semibold text-fg">Stock Trading Simulator</h3>
+        </div>
+<p class="mt-3 text-sm leading-relaxed text-fg/80">Stock trading simulator built on MVC architecture and SOLID principles, with design patterns enforcing loose coupling and a modular, maintainable codebase.</p>        <ul class="mt-3 space-y-1 text-sm text-fg/75">
+<li>• Wrote Java code using Test-Driven Development (TDD) — unit and integration testing with JUnit — and ran code reviews to limit defects and lift code quality.</li>        </ul>
+        <p class="mt-auto pt-4 font-mono text-xs text-mute">Java · JUnit · Swing</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS + EDUCATION -->
+  <section class="grid gap-12 py-16 lg:grid-cols-2">
+    <div id="skills">
+      <p class="section-title">03 / toolbox</p>
+      <h2 class="section-h">Skills</h2>
+      <div class="mt-8 space-y-6">
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-mute">Languages</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+<span class="chip">Java</span><span class="chip">Kotlin</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Swift</span><span class="chip">Python</span>          </div>
+        </div>
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-mute">Web Development</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+<span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Spring Boot</span><span class="chip">Redux</span>          </div>
+        </div>
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-mute">Cloud and DevOps</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+<span class="chip">AWS</span><span class="chip">Lambda</span><span class="chip">API Gateway</span><span class="chip">CloudWatch</span><span class="chip">SQS</span><span class="chip">EventBridge</span><span class="chip">S3</span><span class="chip">CDK</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">CI</span><span class="chip">CD</span>          </div>
+        </div>
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-mute">Databases</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+<span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">AWS DynamoDB</span><span class="chip">Redis</span>          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="education">
+      <p class="section-title">04 / where I studied</p>
+      <h2 class="section-h">Education</h2>
+      <div class="mt-8 space-y-5">
+        <div class="card">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">Northeastern University</h3>
+            <span class="font-mono text-xs text-mute">Graduated December 2024</span>
+          </div>
+<p class="mt-1 text-sm text-fg/80">Master of Science in Computer Science · Boston, MA</p>          <ul class="mt-2 space-y-1 text-sm text-fg/70">
+<li>• GPA: 3.75 / 4.0</li>          </ul>
+        </div>
+        <div class="card">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">Sandip University</h3>
+            <span class="font-mono text-xs text-mute">Graduated July 2022</span>
+          </div>
+<p class="mt-1 text-sm text-fg/80">Bachelor of Technology in Computer Science and Engineering · Nashik, India</p>          <ul class="mt-2 space-y-1 text-sm text-fg/70">
+<li>• GPA: 8.65 / 10.0</li>          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTHER (certs, awards, languages, etc.) -->
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 text-center">
+    <p class="section-title">05 / get in touch</p>
+    <h2 class="section-h">Let's talk.</h2>
+    <p class="mx-auto mt-4 max-w-xl text-fg/75">
+      Inbox is open — whether it's a role, a project, or just to say hi.
+    </p>
+    <a href="mailto:darshanbhokare14@gmail.com"
+       class="mt-8 inline-block rounded-full bg-accent px-7 py-3 text-sm font-medium text-ink hover:bg-accent/90">
+      darshanbhokare14@gmail.com
+    </a>
+    <div class="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-mute">
+<span>857-350-5977</span><span>Boston, MA</span>    </div>
+  </section>
+
+  <footer class="border-t border-edge/60 py-8 text-center font-mono text-xs text-mute">
+    Built with Claude Code · Darshan Mahendra Bhokare
+  </footer>
+</main>
+
+</body>
+</html>
